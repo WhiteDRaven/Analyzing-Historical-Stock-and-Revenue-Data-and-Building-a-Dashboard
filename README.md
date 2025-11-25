@@ -8,6 +8,7 @@ The project is structured into two modular notebooks to simulate a production pi
 1.  **Data Processing (ETL):** Cleaning, formatting, and feature engineering.
 2.  **Strategic Analysis:** EDA, RFM Segmentation, Market Basket Analysis, and Cohorts.
 
+note: before run the notebooks please unzip OnlineRetail.zip in data folder
 ---
 
 ## Key Findings & Visualizations
